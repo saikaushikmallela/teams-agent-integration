@@ -1,0 +1,35 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.19/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.19",
+  "version": "1.0.0",
+  "id": "b273de3a-48c5-4933-98a3-a29808d380dc",
+  "developer": {
+    "name": "Sai Kaushik",
+    "websiteUrl": "https://crystalloidal-uncomputed-jamey.ngrok-free.dev",
+    "privacyUrl": "https://crystalloidal-uncomputed-jamey.ngrok-free.dev/privacy",
+    "termsOfUseUrl": "https://crystalloidal-uncomputed-jamey.ngrok-free.dev/terms"
+  },
+  "name": {
+    "short": "HackBot2",
+    "full": "Teams OpenAI Memory Bot for hackathon"
+  },
+  "description": {
+    "short": "A Teams bot with OpenAI-backed memory",
+    "full": "Answers channel questions and links earlier answers when the same question is asked again."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#FFFFFF",
+  "bots": [
+    {
+      "botId": "b273de3a-48c5-4933-98a3-a29808d380dc",
+      "scopes": ["team"],
+      "supportsFiles": false,
+      "isNotificationOnly": false
+    }
+  ],
+  "permissions": ["identity", "messageTeamMembers"],
+  "validDomains": ["crystalloidal-uncomputed-jamey.ngrok-free.dev"]
+}
